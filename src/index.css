@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* ===== Theme Variables ===== */
+:root {
+    --primary: #ff007f;
+    /* Neon pink */
+    --secondary: #ffb400;
+    /* Gold accent */
+    --background-dark: #0a0a0f;
+    /* Deep night */
+    --text-light: #ffffff;
+    --text-muted: #c5c5c5;
+}
+
+/* ===== Animated Gradient Background ===== */
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+body {
+    background: linear-gradient(-45deg, #0a0a0f, #1a0033, #330033, #0a0a0f);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    color: var(--text-light);
+    font-family: 'Poppins', sans-serif;
+}
+
+.active {
+    color: var(--secondary);
+    text-shadow: 0 0 10px var(--secondary);
+}
